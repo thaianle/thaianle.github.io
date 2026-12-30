@@ -8,7 +8,7 @@
 
 <meta name="author" content="An Le, Lucas Budiansky">
 <meta name="dcterms.date" content="2026-05-17">
-<meta name="description" content=" Page under construction. Check back later for more updates!">
+<meta name="description" content="A 24-hour AI-assisted projects that compares volunteer-based flooding reports with official government storm reports.">
 
 <title>Mapping Volunteer-Based Flooding Event Reports to Actual Meteorological Data – An Le</title>
 <style>
@@ -51,6 +51,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/bootstrap/bootstrap-3ae27cb03a71b01d9aa76e66095939e6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/bootstrap/bootstrap-dark-116c33df529c9c69235904446eb4f78d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../site_libs/bootstrap/bootstrap-3ae27cb03a71b01d9aa76e66095939e6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/quarto-contrib/embedpdf-1.0.2/embedpdf.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -277,6 +278,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../projects.html"> 
 <span class="menu-text">Projects</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../blogs.html"> 
+<span class="menu-text">Blogs</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -305,7 +310,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    <br><strong>Page under construction. Check back later for more updates!</strong>
+    A 24-hour AI-assisted projects that compares volunteer-based flooding reports with official government storm reports.
   </div>
 </div>
 
@@ -334,9 +339,29 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>Page under construction. Check back later for more updates!</strong></p>
+<p><strong><em>Notes on Generative AI usage:</em></strong> <strong>We used Generative AI, specifically Claude Code Pro, to perform the initial brainstorming, data wrangling and visualization code associated with our analysis findings. We did not use AI to generate the exact ideas expressed in our presentation nor the presentation itself.</strong></p>
+<p>This project was our prize-winning submission for the Bates College’s first ever intramural hackathon, the Bobcat Hackathon <a href="https://www.instagram.com/bobcat_hackathon/">(see the hackathon’s Instagram page here)</a>. I collaborated with a fellow first-year student to develop a systematic way of mapping volunteer-based flooding event reports to official storm report data from government agencies.</p>
+<p>Our motivation is rooted in the following goal: A climate-related incident that only appeared in volunteer-based but not in official data might indicate the area was desperately needing government involvement. In contrast, an incident that appeared in official but not in volunteer-based reports would prompt policy-makers to attentively consider the resident demographic and climate severity factors that could explain the lack of community alarms.</p>
+<p>Our presentation slides for this project are attached below:</p>
+<div class="embedpdf" data-src="pdf_docs/2026.05.17_slides_Bates_Hackathon.pdf" data-renderer="pdfjs" data-width="800" data-height="800"><a href="pdf_docs/2026.05.17_slides_Bates_Hackathon.pdf" download="">Download PDF file.</a></div><p><a class="embedpdf-btn" href="pdf_docs/2026.05.17_slides_Bates_Hackathon.pdf" download="">Download Slides</a></p>
+<p>A Jupyter Notebook file, which contains the detailed code to generate many visualizations used in the slides along with explanations, <strong>will be available soon on a publicly available GitHub repository.</strong> I developed this notebook file and the corresponding visualizations by prompting Claude Code Pro to perform certain parts of the data science workflow, which include data wrangling and visualization.</p>
+<p>Although the hackathon lasted for a very short time (literally just for 24 hours), I still felt that I learned a great deal from this friendly competition. I had the experience of performing an AI-assisted data analysis project under time pressure and with limited domain knowledge, which is a useful preparation for my upcoming internships and future programming projects.</p>
+<p>We would like to give special thanks to the Department of Digital and Computational Studies and the Center for Purposeful Work at Bates College, along with the main organizers, <a href="https://www.linkedin.com/in/alina-kunakbayeva-212338357/">Alina Kunakbayeva</a>, <a href="https://www.linkedin.com/in/razvannegru/">Razvan Negru</a>, and <a href="https://www.linkedin.com/in/sakina-saidi-b47474106/">Sakina Saidi</a> for organizing such a meaningful learning opportunity right on our campus. In addition, we also want to express our gratitude to our mentor, Professor <a href="https://inquire.catapult.bates.edu/">Carrie Diaz Eaton</a>, for providing us with the case study and background information on the topic that helps make this project possible.</p>
+<p>To learn more about the hackathon and our case study, continue reading the additional information below.</p>
+<section id="about-the-hackathon" class="level3">
+<h3 class="anchored" data-anchor-id="about-the-hackathon">About the Hackathon</h3>
+<p>The <a href="https://www.instagram.com/bobcat_hackathon/">Bobcat Hackathon</a> is considered Bates’ first intramural hackathon, sponsored by the Department of Digital and Computational Studies and the Center for Purposeful Work at Bates College. On May 16-17, 2026, teams of 1-3 students built solutions to address certain issues as case studies from campus and community partners, which culminated in a final presentation. These partners would also serve as mentors where teams can ask questions and clarify expectations on the project’s deliverables. Judges from industry, alumni, and faculty would pick the winners.</p>
+<p>Instead of showcasing pure technical skills, this hackathon was oriented towards business and community services. Each individual participant was allowed to use a temporary Claude AI Pro account for programming assistance, and as a result, no programming experience was required. However, from my personal experience at the hackathon, prior knowledge is still very useful to generate instructive and meaningful prompts that achieve the project’s purpose much more efficiently under the time constraints.</p>
+</section>
+<section id="about-the-case-study" class="level3">
+<h3 class="anchored" data-anchor-id="about-the-case-study">About the Case Study</h3>
+<p>The case study was proposed by Professor <a href="https://inquire.catapult.bates.edu/">Carrie Diaz Eaton</a> as an expansion to their project-based and community-engaged course, DCS 236: “VECINA: Civic Data Design With and For Communities”.</p>
+<p><strong>VECINA (Visualizing Environmental and Community Information for Neighborhood Advocacy)</strong> is a research collaboration between data science researchers, the non-profit organization Woonasquatucket River Watershed Council (WRWC), and Latinx residents in Providence, Rhode Island. VECINA is aimed at documenting the community impacts of flooding in the area beyond the damage and fatalities, such as residents’ lack of access to insurance, reporting channels, and support resources. Some projects from VECINA include conducting focus group interviews, constructing databases and maps of flood reports, and writing communications papers for scientists and city officials.</p>
+<p>Building on the data-related projects of VECINA, the case study suggested observing mismatches between data-driven flooding models and community report databases, or constructing maps that correlate flooding reports with existing infrastructure. We factored these suggestions in our actual hackathon submission.</p>
+<p>For additional information, see the full presentation of the case study in <a href="https://docs.google.com/presentation/d/1cRWgKsH89VfuwSmA_DyRBkyEFAZ1PiTlL1dZwG4ElAk/edit?usp=sharing">this link</a> <em>(note that many slides contain Spanish texts with English equivalents.)</em></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -763,4 +788,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="../site_libs/quarto-contrib/embedpdf-1.0.2/embedpdf-viewer.js" type="module"></script>
 </body></html>

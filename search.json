@@ -1,66 +1,59 @@
 [
   {
-    "objectID": "research/2026.07.27_NCAA_Transfers.html",
-    "href": "research/2026.07.27_NCAA_Transfers.html",
-    "title": "The Effects of Transferring on Player Performance: An Analysis on NCAA Division I Men’s Basketball",
-    "section": "",
-    "text": "This project, which explored the effects of transferring on athletic performance in NCAA Division I men’s basketball tournaments, serves as the capstone project for the Carnegie Mellon Sports Analytics Camp (CMSACamp) research program. The project was developed in collaboration with my partner, Kendall Lucas from Duquesne University, with the assistance of Katerina Wu, an external advisor from the University of Pittsburgh Athletics. In the group, I served as the main person responsible for the project’s statistical methodology, including conceptualization and implementation via R programming using libraries such as MatchIt and lme4.\nWe were very grateful for the people in Carnegie Mellon University Statistics and Data Science and University of Pittsburgh Athletics who made this eventful meaningful research opportunity at CMSACamp possible. Specifically, we would like to give special thanks to Katerina Wu, Sara Colando, Erin Franke, Princess Allotey, Ron Yurko, other CMSACamp TAs and guest speakers who provided guidance and support throughout the research process.\nIf time permits, I might also share a beginner-friendly rundown of the project, as well as my personal experiences applying to and working at CMSACamp in this blog post.\n\nProject Deliverables\nIn our time at CMSACamp, we were tasked with delivering the same capstone project findings in multiple ways: an academic poster, a 10-minute slide presentation, and a comprehensive written report. Personally, I believed that the program is helping students to present their projects to a diverse range of audiences.\nOur poster gives a concise overview of the project, including our motivations, statistical approach, and findings:\nDownload PDF file.Download Poster\nNext, we have the slides used for presentation in the final day of our research program, to an audience mostly coming from CMU Statistics and external project advisors that worked specifically with CMSACamp:\nDownload PDF file.Download Slides\nNote that when I was designing the slides and posters, I mimicked the University of Pittsburgh branding as closely as possible, like in a company where we were presenting to Pitt stakeholders. This involved using Pitt’s Royal Blue and Gold as the main color palette, and using available Google Fonts that are similar in appearance to Pitt-specific fonts. This also partly explained why some of our fonts were messed up when I tried to export our Google Slides design into PDF format.\nFinally, our full-length detailed report that showed our thinking throughout the research process, from exploratory data analysis to justifications for model choice, is accessible via this link. The code to reproduce our visualizations and findings is also publicly available as a GitHub repository here.\nIf you want to see awesome research projects in statistics and data science that our cohort made during CMSACamp 2026 (including us!), they are also publicly available here."
-  },
-  {
-    "objectID": "research/2025.12.05_Econometrics_Final_Project.html",
-    "href": "research/2025.12.05_Econometrics_Final_Project.html",
-    "title": "Is Fast Fashion’s Prominence Correlated with National Wealth? A Study of Inditex Group’s Store Density",
+    "objectID": "research/2026.12.10_Econ_of_Education_Proposal.html",
+    "href": "research/2026.12.10_Econ_of_Education_Proposal.html",
+    "title": "Research Design Proposal: The Effects of Middle School Economic Need on New York City Specialized High School Application Rate",
     "section": "",
     "text": "Page under construction. Check back later for more updates!\nFull project and code is available upon request."
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "research/2026.04.23_Exp_Econ_Pre_Analysis.html",
+    "href": "research/2026.04.23_Exp_Econ_Pre_Analysis.html",
+    "title": "How the Sentiment of Strategy Advice Impacts School Choice Truth-Telling in Different Information Settings",
     "section": "",
-    "text": "In designing this page, I used the embedpdf extension in Quarto, created by Jeffrey Girard.\nPage under construction. Check back later for more updates!"
+    "text": "Page under construction. Check back later for more updates!\nFull project and code is available upon request."
   },
   {
-    "objectID": "projects.html#research-projects-and-writing-samples",
-    "href": "projects.html#research-projects-and-writing-samples",
-    "title": "Projects",
-    "section": "Research Projects and Writing Samples",
-    "text": "Research Projects and Writing Samples\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nThe Effects of Transferring on Player Performance: An Analysis on NCAA Division I Men’s Basketball\n\n\n\nR\n\nCMSACamp\n\n\n\nCapstone project for CMSACamp 2026, done in collaboration with Kendall Lucas (Duquesne University) and Katerina Wu (University of Pittsburgh).\n\n\n\nAn Le, Kendall Lucas, Katerina Wu\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHow the Sentiment of Strategy Advice Impacts School Choice Truth-Telling in Different Information Settings\n\n\n\nQualtrics\n\nClass Projects\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nApr 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Fast Fashion’s Prominence Correlated with National Wealth? A Study of Inditex Group’s Store Density\n\n\n\nStata\n\nClass Projects\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le, James Flavell, Kai Huang\n\n\nDec 5, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nStatistical Replication Project: Gender Differences in Accepting and Receiving Requests for Tasks with Low Promotability\n\n\n\nStata\n\nClass Projects\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le, Augustus Giller, Gray Doyle\n\n\nApr 20, 2025\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "projects.html#data-analysis-and-programming-projects",
-    "href": "projects.html#data-analysis-and-programming-projects",
-    "title": "Projects",
-    "section": "Data Analysis and Programming Projects",
-    "text": "Data Analysis and Programming Projects\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nUltimate Frisbee Association Throwing: An Exploratory Data Analysis\n\n\n\nR\n\nCMSACamp\n\n\n\nMini-project for CMSACamp 2026 to practice programming, collaboration, and presentation, preparing students for the capstone project later in the program.\n\n\n\nJulia Biesiada, Vivian Du, An Le\n\n\nJun 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Volunteer-Based Flooding Event Reports to Actual Meteorological Data\n\n\n\nPython\n\nHackathon\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le, Lucas Budiansky\n\n\nMay 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting Future Sales from a Kaggle Competition Dataset\n\n\n\nPython\n\nIndependent\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nAug 22, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nExtracting Data and Modeling with the Raw New York State Education Department (NYSED) Report Card\n\n\n\nPython\n\nSQL\n\nIndependent\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nJul 18, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich Customers Are More Likely to Use a Bank’s Service? Analysis from a Kaggle Dataset\n\n\n\nPython\n\nIndependent\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nJul 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nWorld and National Population Trends from US Census Bureau’s International Database\n\n\n\nPython\n\nIndependent\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nJun 20, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nAn Analysis of the Commercial Real Estate Market with Savills Data\n\n\n\nPython\n\nHackathon\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nJondall Norris, Madina Sotvoldieva, An Le\n\n\nApr 6, 2025\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "programming/2026.05.17_Bates_Hackathon.html",
-    "href": "programming/2026.05.17_Bates_Hackathon.html",
-    "title": "Mapping Volunteer-Based Flooding Event Reports to Actual Meteorological Data",
+    "objectID": "research/2025.04.20_Econ_Stats_Replication_Project.html",
+    "href": "research/2025.04.20_Econ_Stats_Replication_Project.html",
+    "title": "Statistical Replication Project: Gender Differences in Accepting and Receiving Requests for Tasks with Low Promotability",
     "section": "",
-    "text": "Page under construction. Check back later for more updates!"
+    "text": "Page under construction. Check back later for more updates!\nFull project and code is available upon request."
   },
   {
-    "objectID": "programming/2025.07.18_NYSED_Report_Card.html",
-    "href": "programming/2025.07.18_NYSED_Report_Card.html",
-    "title": "Extracting Data and Modeling with the Raw New York State Education Department (NYSED) Report Card",
+    "objectID": "programming/2026.06.16_UFA_Throwing.html",
+    "href": "programming/2026.06.16_UFA_Throwing.html",
+    "title": "Ultimate Frisbee Association Throwing: An Exploratory Data Analysis",
+    "section": "",
+    "text": "This is a mini Exploratory Data Analysis (EDA) project that is part of the Carnegie Mellon Sports Analytics Camp (CMSACamp) 2026 research program.\nFor this project, my team was assigned a dataset of throw-level data in 4 seasons of the Ultimate Frisbee Association (UFA), formerly known as the American Ultimate Disc League (AUDL), a professional ultimate frisbee tournament. For about 2 weeks, we were tasked with exploring the dataset using programming and statistical techniques, such as data cleaning, data visualization, and clustering analysis.\nIn the group, I visualized the location of goals scored and turnovers made by the New York Empire, an “elite” team and the Tampa Bay Cannons, a “struggling” team, using heat maps. Both the Empire and the Cannons have approximately similar scoring patterns, but the Cannons’ turnover locations are more concentrated than the Empire. This case study gives a potential reason why in ultimate frisbee, similar strategies may lead to very different outcomes depending on the team.\nThroughout the project, we have learned to navigate data from a niche sport like ultimate frisbee without prior domain knowledge, familiarize ourselves with R programming and collaboration via GitHub, as well as practicing our presentation to prepare for the capstone project in CMSACamp.\nOur presentation slides for this project are attached below:\nDownload PDF file.Download Slides\nThe code to reproduce our visualizations and findings is also publicly available as a GitHub repository here."
+  },
+  {
+    "objectID": "programming/2025.08.22_Future_Sales_Prediction.html",
+    "href": "programming/2025.08.22_Future_Sales_Prediction.html",
+    "title": "Predicting Future Sales from a Kaggle Competition Dataset",
     "section": "",
     "text": "Page under construction. Check back later for more updates!"
   },
   {
-    "objectID": "programming/2025.06.20_International_Database.html",
-    "href": "programming/2025.06.20_International_Database.html",
-    "title": "World and National Population Trends from US Census Bureau’s International Database",
+    "objectID": "programming/2025.07.10_Bank_Marketing.html",
+    "href": "programming/2025.07.10_Bank_Marketing.html",
+    "title": "Which Customers Are More Likely to Use a Bank’s Service? Analysis from a Kaggle Dataset",
     "section": "",
     "text": "Page under construction. Check back later for more updates!"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "An Le",
+    "objectID": "programming/2025.04.06_Colby_Hackathon.html",
+    "href": "programming/2025.04.06_Colby_Hackathon.html",
+    "title": "An Analysis of the Commercial Real Estate Market with Savills Data",
     "section": "",
-    "text": "I’m a Mathematics & Economics double major and Digital and Computational Studies minor at Bates College. My current career interests are in research and data analytics/data science, particularly in socio-economic and financial contexts. I am always excited to uncover patterns in the data and contribute my insights to informed decisions.\nIn addition, I also have extensive experience in writing and language tutoring, helping my fellow students with their classwork while cultivating meaningful relationships. In my free time, I enjoy watching televised quiz shows and sharing the fun facts that I have learned."
+    "text": "Page under construction. Check back later for more updates!"
+  },
+  {
+    "objectID": "blogs.html",
+    "href": "blogs.html",
+    "title": "Blogs",
+    "section": "",
+    "text": "Page under construction. Check back later for more updates!\n\n\n\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
@@ -74,35 +67,35 @@
     "href": "about.html#education",
     "title": "Profile",
     "section": "Education",
-    "text": "Education\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBates College\nEconomics and Mathematics Major, Digital and Computational Studies Minor\nLewiston, ME\nExpected Graduation: May 2028\n\n\n\nRelevant Coursework: Experimental Economics, Mathematical Image Processing, Introduction to Abstraction (proof-based mathematics course), Computing for Insight\nClubs and Societies: Data Club, Math Club, International Club"
+    "text": "Education\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBates College\nEconomics and Mathematics Major, Digital and Computational Studies Minor\nLewiston, ME\nExpected Graduation: May 2028\n\n\n\nRelevant Coursework: Economics of Education, Experimental Economics, Real Analysis, Econometrics, Multivariable Calculus, Linear Algebra, Probability, Mathematical Image Processing, Computing for Insight\nClubs and Societies: Data Club, Math Club, International Club"
   },
   {
     "objectID": "about.html#research-experience",
     "href": "about.html#research-experience",
     "title": "Profile",
     "section": "Research Experience",
-    "text": "Research Experience\n\n\n\n\n\n\n\n\n\n\n\n\nCarnegie Mellon Sports Analytics Camp (CMSACamp)\nUndergraduate Research Fellow\nPittsburgh, PA\nJun 2026 - Jul 2026\n\n\nAdvisor: Katerina Wu (University of Pittsburgh)\n\n\nSelected among 16 undergraduate rising juniors and seniors nationwide for a 2-month sports analytics research experience at Carnegie Mellon University.\nAttend daily lectures on data analysis and statistical learning applied to sports; collaborate with other research fellows and an external industry partner to develop a data analysis and modeling project.\n\n\n\nGoff Lab for Experimental Economics (GLEE) at Bates College\nEconomic Research Assistant\nLewiston, ME\nFeb 2026 - Present\n\n\nCo-PI: Sandra Goff (Bates College), John Ifcher (Santa Clara University)\n\n\nImplemented economic experiments to assess how the framing of negative externalities associated with a transaction influences market participants' attitudes and decision-making.\nCollaborated with professors Sandra Goff (Bates College) and John Ifcher (Santa Clara University) to adapt related in-person experiments into a one-shot survey on Qualtrics and an interactive simulation on oTree."
+    "text": "Research Experience\n\n\n\n\n\n\n\n\n\n\n\n\nCarnegie Mellon Sports Analytics Camp (CMSACamp)\nUndergraduate Research Fellow\nPittsburgh, PA\nJun 2026 - Jul 2026\n\n\nProject 1: The Effects of Transferring on Player Performance\nAdvisor: Katerina Wu (University of Pittsburgh)\n\n\nImplemented a regression model in R on a dataset of 10,000+ NCAA Division I men’s basketball players across four seasons to quantify the expected change in points per game associated with a transfer.\nDeveloped player-level variables related to performance relative to team baselines and transfer histories, informing transfer decisions for players and recruitment strategies for coaching staff.\nDelivered a 10-minute oral presentation on the project’s methodology and key findings to leading Statistics researchers and sports analytics professionals at the 2026 Carnegie Mellon Sports Analytics Conference.\n\nProject 2: Ultimate Frisbee Association (UFA) Throwing\n\n\nAnalyzed event data for 300,000+ throws across four seasons of a professional ultimate frisbee tournament to quantify team and individual playing styles as proxies of overall team competitiveness.\nVisualized trends in scoring and turnover locations for two teams using heat maps in R as a case study to illustrate how teams with similar strategies may achieve varying outcomes.\n\n\n\nGoff Lab for Experimental Economics (GLEE) at Bates College\nEconomic Research Assistant\nLewiston, ME\nFeb 2026 - Present\n\n\nCo-PI: Sandra Goff (Bates College), John Ifcher (Santa Clara University)\n\n\nImplemented economic experiments to assess how the framing of negative externalities associated with a transaction influences market participants' attitudes and decision-making.\nCollaborated with professors Sandra Goff (Bates College) and John Ifcher (Santa Clara University) to adapt related in-person experiments into a one-shot survey on Qualtrics and an interactive simulation on oTree."
   },
   {
     "objectID": "about.html#presentations",
     "href": "about.html#presentations",
     "title": "Profile",
     "section": "Presentations",
-    "text": "Presentations\nLe, A., Lucas, K. (Forthcoming). The Effects of Transferring on Player Performance: An Analysis on NCAA Division I Men’s Basketball [Conference presentation]. Carnegie Mellon Sports Analytics Conference, Pittsburgh, PA, United States. Scheduled 2026, October 24.\nLe, A., Lucas, K. (2026, July 24). The Effects of Transferring on Player Performance: An Analysis on NCAA Division I Men’s Basketball [Oral and poster presentation]. Carnegie Mellon Sports Analytics Camp, Pittsburgh, PA, United States. https://www.stat.cmu.edu/cmsac/sure/2026/showcase/ncaa_transfers/poster.pdf"
+    "text": "Presentations\nLe, A., Lucas, K. (2026, October 24). The Effects of Transferring on Player Performance: An Analysis on NCAA Division I Men’s Basketball [Conference presentation]. Carnegie Mellon Sports Analytics Conference, Pittsburgh, PA, United States. https://www.youtube.com/watch?v=CQ4dGi-7p4M\nLe, A., Lucas, K. (2026, July 24). The Effects of Transferring on Player Performance: An Analysis on NCAA Division I Men’s Basketball [Oral and poster presentation]. Carnegie Mellon Sports Analytics Camp, Pittsburgh, PA, United States. https://www.stat.cmu.edu/cmsac/sure/2026/showcase/ncaa_transfers/poster.pdf"
   },
   {
     "objectID": "about.html#work-experience",
     "href": "about.html#work-experience",
     "title": "Profile",
     "section": "Work Experience",
-    "text": "Work Experience\n\n\n\n\n\n\n\n\n\n\n\n\nBates College Student Writing and Language Center\nWriting Fellow\nLewiston, ME\nSep 2025 - Present\n\n\n\nProvided personalized feedback and guidance for writing assignments at all stages of the writing process, across multiple genres and disciplines.\nDeveloped strategies drawn from specialized writing and pedagogy training to help students enhance their writing skills and navigate the writing curriculum at Bates College.\n\n\n\nBates College Department of Mathematics\nMathematics/Digital and Computational Studies Grader\nLewiston, ME\nJan 2025 - Dec 2025\n\n\n\nGraded and gave detailed feedback on weekly in-class and homework assignments for 3 class sections with ~80 students in total.\nGained hands-on experience in cleaning and visualizing data with R, reporting analysis results with R Markdown, and managing projects with GitHub."
+    "text": "Work Experience\n\n\n\n\n\n\n\n\n\n\n\n\nBates College, Department of Digital and Computational Studies\nTeaching Assistant\nLewiston, ME\nSep 2025 - Dec 2025\n\n\n\nAssessed individual performance regarding attendance, engagement, and programming competency for ~40 students across 2 sections of the course Calling Bull: Data Literacy and Information Science.\nProvided programming support, answered questions on course assignments, and evaluated student understanding through oral assessments of submitted work in Friday lab sessions.\n\n\n\nBates College, Student Writing and Language Center\nWriting Fellow\nLewiston, ME\nSep 2025 - Present\n\n\n\nProvided personalized feedback and guidance for writing assignments at all stages of the writing process, across multiple genres and disciplines.\nDeveloped strategies drawn from specialized writing and pedagogy training to help students enhance their writing skills and navigate the writing curriculum at Bates College.\n\n\n\nBates College Department of Mathematics\nMathematics/Digital and Computational Studies Grader\nLewiston, ME\nJan 2025 - Dec 2025\n\n\n\nGraded and gave detailed feedback on weekly in-class and homework assignments for 3 class sections with ~80 students in total.\nGained hands-on experience in cleaning and visualizing data with R, reporting analysis results with R Markdown, and managing projects with GitHub.\n\n\n\nVNPT-IT Innovation Center\nData Intern\nLewiston, ME\nJan 2025 - Dec 2025\n\n\n\nImplemented regression and classification algorithms in Python to develop predictive models for sales trends and marketing outreach effectiveness on ~3 million records of sales transactions.\nCollaborated with a team of 6 student interns from top Vietnamese universities to share insights and formulate data-driven action plans aimed at reducing customer churn and transaction fraud."
   },
   {
     "objectID": "about.html#leadership-extracurricular-activities",
     "href": "about.html#leadership-extracurricular-activities",
     "title": "Profile",
     "section": "Leadership & Extracurricular Activities",
-    "text": "Leadership & Extracurricular Activities\n\n\n\n\n\n\n\n\n\n\n\n\nBates College Department of Education\nFieldwork Participant\nAuburn, ME\nSep 2025 - Dec 2025\n\n\n\nObserved and assisted a teacher in algebra and pre-calculus classes at Edward Little High School for 3.5 hours per week as part of an Education course at Bates College.\nCollaborated with the host teacher to provide targeted support to students in small-group settings and prepare the necessary instructional materials.\n\n\n\nBates College Harward Center for Community Partnerships\nCommunity-Engaged Learning Participant\nLewiston, ME\nApr 2025 - May 2025\n\n\n\nDesigned and conducted two 30-minute creative writing workshops for 30 students at Geiger Elementary School as part of a Short Term course at Bates College.\nApplied understanding of the relationship between language and experience in developing lesson plans."
+    "text": "Leadership & Extracurricular Activities\n\n\n\n\n\n\n\n\n\n\n\n\nBates College, Center for Global Education\nSenior International Buddy\nLewiston, ME\nSep 2026 - Dec 2026\n\n\n\nMentored 2 first-year international students at Bates College to support their academic and cultural transition through frequent communication, dedicating approximately 6 hours per month.\nFacilitated cross-cultural communication by organizing various on-campus events throughout the fall semester to connect new international students with upper-class mentors.\n\n\n\nBates College Department of Education\nFieldwork Participant\nAuburn, ME\nSep 2025 - Dec 2025\n\n\n\nObserved and assisted a teacher in algebra and pre-calculus classes at Edward Little High School for 3.5 hours per week as part of an Education course at Bates College.\nCollaborated with the host teacher to provide targeted support to students in small-group settings and prepare the necessary instructional materials.\n\n\n\nBates College Harward Center for Community Partnerships\nCommunity-Engaged Learning Participant\nLewiston, ME\nApr 2025 - May 2025\n\n\n\nDesigned and conducted two 30-minute creative writing workshops for 30 students at Geiger Elementary School as part of a Short Term course at Bates College.\nApplied understanding of the relationship between language and experience in developing lesson plans."
   },
   {
     "objectID": "about.html#honors-and-awards",
@@ -116,48 +109,69 @@
     "href": "about.html#skills-and-interests",
     "title": "Profile",
     "section": "Skills and Interests",
-    "text": "Skills and Interests\n\n\n\n\n\n\n\n\nLanguages\nVietnamese (Native), English (Fluent)\n\n\nProgramming\nPython, R (Advanced), Stata, SQL, git/GitHub (Intermediate), MATLAB, Qualtrics, oTree, Linux/bash (Basic)\n\n\nTypesetting\nMicrosoft Office Suite, Google Workspace (Proficient), Canva, LaTeX (Intermediate), Quarto (Basic)\n\n\nInterests\nTeaching, Peer Tutoring, Singing, Piano, Electronic Keyboard, Soccer, Trivia\n\n\n\n\n\n\n\n\nLast updated: July 26, 2026."
+    "text": "Skills and Interests\n\n\n\n\n\n\n\n\nLanguages\nVietnamese (Native), English (Fluent)\n\n\nProgramming\nPython, R (Advanced), Stata, SQL, git/GitHub (Intermediate), MATLAB, Qualtrics, oTree, Linux/bash (Basic)\n\n\nTypesetting\nMicrosoft Office Suite, Google Workspace (Proficient), Canva, LaTeX (Intermediate), Quarto (Basic)\n\n\nInterests\nTeaching, Peer Tutoring, Singing, Piano, Electronic Keyboard, Soccer, Trivia\n\n\n\n\n\n\n\n\nLast updated: November 16, 2026."
   },
   {
-    "objectID": "programming/2025.04.06_Colby_Hackathon.html",
-    "href": "programming/2025.04.06_Colby_Hackathon.html",
-    "title": "An Analysis of the Commercial Real Estate Market with Savills Data",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "An Le",
+    "section": "",
+    "text": "I’m a Mathematics & Economics double major and Digital and Computational Studies minor at Bates College. My current career interests are in research and data analytics/data science, particularly in socio-economic and financial contexts. I am always excited to uncover patterns in the data and contribute my insights to informed decisions.\nIn addition, I also have extensive experience in writing and language tutoring, helping my fellow students with their classwork while cultivating meaningful relationships. In my free time, I enjoy watching televised quiz shows and sharing the fun facts that I have learned."
+  },
+  {
+    "objectID": "programming/2025.06.20_International_Database.html",
+    "href": "programming/2025.06.20_International_Database.html",
+    "title": "World and National Population Trends from US Census Bureau’s International Database",
     "section": "",
     "text": "Page under construction. Check back later for more updates!"
   },
   {
-    "objectID": "programming/2025.07.10_Bank_Marketing.html",
-    "href": "programming/2025.07.10_Bank_Marketing.html",
-    "title": "Which Customers Are More Likely to Use a Bank’s Service? Analysis from a Kaggle Dataset",
+    "objectID": "programming/2025.07.18_NYSED_Report_Card.html",
+    "href": "programming/2025.07.18_NYSED_Report_Card.html",
+    "title": "Extracting Data and Modeling with the Raw New York State Education Department (NYSED) Report Card",
     "section": "",
     "text": "Page under construction. Check back later for more updates!"
   },
   {
-    "objectID": "programming/2025.08.22_Future_Sales_Prediction.html",
-    "href": "programming/2025.08.22_Future_Sales_Prediction.html",
-    "title": "Predicting Future Sales from a Kaggle Competition Dataset",
+    "objectID": "programming/2026.05.17_Bates_Hackathon.html",
+    "href": "programming/2026.05.17_Bates_Hackathon.html",
+    "title": "Mapping Volunteer-Based Flooding Event Reports to Actual Meteorological Data",
     "section": "",
-    "text": "Page under construction. Check back later for more updates!"
+    "text": "Notes on Generative AI usage: We used Generative AI, specifically Claude Code Pro, to perform the initial brainstorming, data wrangling and visualization code associated with our analysis findings. We did not use AI to generate the exact ideas expressed in our presentation nor the presentation itself.\nThis project was our prize-winning submission for the Bates College’s first ever intramural hackathon, the Bobcat Hackathon (see the hackathon’s Instagram page here). I collaborated with a fellow first-year student to develop a systematic way of mapping volunteer-based flooding event reports to official storm report data from government agencies.\nOur motivation is rooted in the following goal: A climate-related incident that only appeared in volunteer-based but not in official data might indicate the area was desperately needing government involvement. In contrast, an incident that appeared in official but not in volunteer-based reports would prompt policy-makers to attentively consider the resident demographic and climate severity factors that could explain the lack of community alarms.\nOur presentation slides for this project are attached below:\nDownload PDF file.Download Slides\nA Jupyter Notebook file, which contains the detailed code to generate many visualizations used in the slides along with explanations, will be available soon on a publicly available GitHub repository. I developed this notebook file and the corresponding visualizations by prompting Claude Code Pro to perform certain parts of the data science workflow, which include data wrangling and visualization.\nAlthough the hackathon lasted for a very short time (literally just for 24 hours), I still felt that I learned a great deal from this friendly competition. I had the experience of performing an AI-assisted data analysis project under time pressure and with limited domain knowledge, which is a useful preparation for my upcoming internships and future programming projects.\nWe would like to give special thanks to the Department of Digital and Computational Studies and the Center for Purposeful Work at Bates College, along with the main organizers, Alina Kunakbayeva, Razvan Negru, and Sakina Saidi for organizing such a meaningful learning opportunity right on our campus. In addition, we also want to express our gratitude to our mentor, Professor Carrie Diaz Eaton, for providing us with the case study and background information on the topic that helps make this project possible.\nTo learn more about the hackathon and our case study, continue reading the additional information below.\n\nAbout the Hackathon\nThe Bobcat Hackathon is considered Bates’ first intramural hackathon, sponsored by the Department of Digital and Computational Studies and the Center for Purposeful Work at Bates College. On May 16-17, 2026, teams of 1-3 students built solutions to address certain issues as case studies from campus and community partners, which culminated in a final presentation. These partners would also serve as mentors where teams can ask questions and clarify expectations on the project’s deliverables. Judges from industry, alumni, and faculty would pick the winners.\nInstead of showcasing pure technical skills, this hackathon was oriented towards business and community services. Each individual participant was allowed to use a temporary Claude AI Pro account for programming assistance, and as a result, no programming experience was required. However, from my personal experience at the hackathon, prior knowledge is still very useful to generate instructive and meaningful prompts that achieve the project’s purpose much more efficiently under the time constraints.\n\n\nAbout the Case Study\nThe case study was proposed by Professor Carrie Diaz Eaton as an expansion to their project-based and community-engaged course, DCS 236: “VECINA: Civic Data Design With and For Communities”.\nVECINA (Visualizing Environmental and Community Information for Neighborhood Advocacy) is a research collaboration between data science researchers, the non-profit organization Woonasquatucket River Watershed Council (WRWC), and Latinx residents in Providence, Rhode Island. VECINA is aimed at documenting the community impacts of flooding in the area beyond the damage and fatalities, such as residents’ lack of access to insurance, reporting channels, and support resources. Some projects from VECINA include conducting focus group interviews, constructing databases and maps of flood reports, and writing communications papers for scientists and city officials.\nBuilding on the data-related projects of VECINA, the case study suggested observing mismatches between data-driven flooding models and community report databases, or constructing maps that correlate flooding reports with existing infrastructure. We factored these suggestions in our actual hackathon submission.\nFor additional information, see the full presentation of the case study in this link (note that many slides contain Spanish texts with English equivalents.)"
   },
   {
-    "objectID": "programming/2026.06.16_UFA_Throwing.html",
-    "href": "programming/2026.06.16_UFA_Throwing.html",
-    "title": "Ultimate Frisbee Association Throwing: An Exploratory Data Analysis",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "This is a mini Exploratory Data Analysis (EDA) project that is part of the Carnegie Mellon Sports Analytics Camp (CMSACamp) 2026 research program.\nFor this project, my team was assigned a dataset of throw-level data in 4 seasons of the Ultimate Frisbee Association (UFA), formerly known as the American Ultimate Disc League (AUDL), a professional ultimate frisbee tournament. For about 2 weeks, we were tasked with exploring the dataset using programming and statistical techniques, such as data cleaning, data visualization, and clustering analysis.\nIn the group, I visualized the location of goals scored and turnovers made by the New York Empire, an “elite” team and the Tampa Bay Cannons, a “struggling” team, using heat maps. Both the Empire and the Cannons have approximately similar scoring patterns, but the Cannons’ turnover locations are more concentrated than the Empire. This case study gives a potential reason why in ultimate frisbee, similar strategies may lead to very different outcomes depending on the team.\nThroughout the project, we have learned to navigate data from a niche sport like ultimate frisbee without prior domain knowledge, familiarize ourselves with R programming and collaboration via GitHub, as well as practicing our presentation to prepare for the capstone project in CMSACamp.\nOur presentation slides for this project are attached below:\nDownload PDF file.Download Slides\nThe code to reproduce our visualizations and findings is also publicly available as a GitHub repository here."
+    "text": "In designing this page, I used the embedpdf extension in Quarto, created by Jeffrey Girard.\nPage under construction. Check back later for more updates!"
   },
   {
-    "objectID": "research/2025.04.20_Econ_Stats_Replication_Project.html",
-    "href": "research/2025.04.20_Econ_Stats_Replication_Project.html",
-    "title": "Statistical Replication Project: Gender Differences in Accepting and Receiving Requests for Tasks with Low Promotability",
+    "objectID": "projects.html#research-projects-and-writing-samples",
+    "href": "projects.html#research-projects-and-writing-samples",
+    "title": "Projects",
+    "section": "Research Projects and Writing Samples",
+    "text": "Research Projects and Writing Samples\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nResearch Design Proposal: The Effects of Middle School Economic Need on New York City Specialized High School Application Rate\n\n\n\nClass Projects\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Effects of Transferring on Player Performance: An Analysis on NCAA Division I Men’s Basketball\n\n\n\nR\n\nCMSACamp\n\n\n\nCapstone project for CMSACamp 2026, done in collaboration with Kendall Lucas (Duquesne University) and Katerina Wu (University of Pittsburgh).\n\n\n\nAn Le, Kendall Lucas, Katerina Wu\n\n\nJul 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHow the Sentiment of Strategy Advice Impacts School Choice Truth-Telling in Different Information Settings\n\n\n\nQualtrics\n\nClass Projects\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nApr 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Fast Fashion’s Prominence Correlated with National Wealth? A Study of Inditex Group’s Store Density\n\n\n\nStata\n\nClass Projects\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le, James Flavell, Kai Huang\n\n\nDec 5, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nStatistical Replication Project: Gender Differences in Accepting and Receiving Requests for Tasks with Low Promotability\n\n\n\nStata\n\nClass Projects\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le, Augustus Giller, Gray Doyle\n\n\nApr 20, 2025\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects.html#data-analysis-and-programming-projects",
+    "href": "projects.html#data-analysis-and-programming-projects",
+    "title": "Projects",
+    "section": "Data Analysis and Programming Projects",
+    "text": "Data Analysis and Programming Projects\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nUltimate Frisbee Association Throwing: An Exploratory Data Analysis\n\n\n\nR\n\nCMSACamp\n\n\n\nMini-project for CMSACamp 2026 to practice programming, collaboration, and presentation, preparing students for the capstone project later in the program.\n\n\n\nJulia Biesiada, Vivian Du, An Le\n\n\nJun 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Volunteer-Based Flooding Event Reports to Actual Meteorological Data\n\n\n\nPython\n\nHackathon\n\n\n\nA 24-hour AI-assisted projects that compares volunteer-based flooding reports with official government storm reports.\n\n\n\nAn Le, Lucas Budiansky\n\n\nMay 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting Future Sales from a Kaggle Competition Dataset\n\n\n\nPython\n\nIndependent\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nAug 22, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nExtracting Data and Modeling with the Raw New York State Education Department (NYSED) Report Card\n\n\n\nPython\n\nSQL\n\nIndependent\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nJul 18, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich Customers Are More Likely to Use a Bank’s Service? Analysis from a Kaggle Dataset\n\n\n\nPython\n\nIndependent\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nJul 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nWorld and National Population Trends from US Census Bureau’s International Database\n\n\n\nPython\n\nIndependent\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nAn Le\n\n\nJun 20, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nAn Analysis of the Commercial Real Estate Market with Savills Data\n\n\n\nPython\n\nHackathon\n\n\n\nPage under construction. Check back later for more updates!\n\n\n\nJondall Norris, Madina Sotvoldieva, An Le\n\n\nApr 6, 2025\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/2025.12.05_Econometrics_Final_Project.html",
+    "href": "research/2025.12.05_Econometrics_Final_Project.html",
+    "title": "Is Fast Fashion’s Prominence Correlated with National Wealth? A Study of Inditex Group’s Store Density",
     "section": "",
     "text": "Page under construction. Check back later for more updates!\nFull project and code is available upon request."
   },
   {
-    "objectID": "research/2026.04.23_Exp_Econ_Pre_Analysis.html",
-    "href": "research/2026.04.23_Exp_Econ_Pre_Analysis.html",
-    "title": "How the Sentiment of Strategy Advice Impacts School Choice Truth-Telling in Different Information Settings",
+    "objectID": "research/2026.07.27_NCAA_Transfers.html",
+    "href": "research/2026.07.27_NCAA_Transfers.html",
+    "title": "The Effects of Transferring on Player Performance: An Analysis on NCAA Division I Men’s Basketball",
     "section": "",
-    "text": "Page under construction. Check back later for more updates!\nFull project and code is available upon request."
+    "text": "This project, which explored the effects of transferring on athletic performance in NCAA Division I men’s basketball tournaments, serves as the capstone project for the Carnegie Mellon Sports Analytics Camp (CMSACamp) research program. The project was developed in collaboration with my partner, Kendall Lucas from Duquesne University, with the assistance of Katerina Wu, an external advisor from the University of Pittsburgh Athletics. In the group, I served as the main person responsible for the project’s statistical methodology, including conceptualization and implementation via R programming using libraries such as MatchIt and lme4.\nWe were very grateful for the people in Carnegie Mellon University Statistics and Data Science and University of Pittsburgh Athletics who made this eventful meaningful research opportunity at CMSACamp possible. Specifically, we would like to give special thanks to Katerina Wu, Sara Colando, Erin Franke, Princess Allotey, Ron Yurko, other CMSACamp TAs and guest speakers who provided guidance and support throughout the research process.\nIf time permits, I might also share a beginner-friendly rundown of the project, as well as my personal experiences applying to and working at CMSACamp in this blog post.\n\nProject Deliverables\nIn our time at CMSACamp, we were tasked with delivering the same capstone project findings in multiple ways: an academic poster, a 10-minute slide presentation, and a comprehensive written report. Personally, I believed that the program is helping students to present their projects to a diverse range of audiences.\nOur poster gives a concise overview of the project, including our motivations, statistical approach, and findings:\nDownload PDF file.Download Poster\nNext, we have the slides used for presentation in the final day of our research program, to an audience mostly coming from CMU Statistics and external project advisors that worked specifically with CMSACamp:\nDownload PDF file.Download Slides\nNote that when I was designing the slides and posters, I mimicked the University of Pittsburgh branding as closely as possible, like in a company where we were presenting to Pitt stakeholders. This involved using Pitt’s Royal Blue and Gold as the main color palette, and using available Google Fonts that are similar in appearance to Pitt-specific fonts. This also partly explained why some of our fonts were messed up when I tried to export our Google Slides design into PDF format.\nFinally, our full-length detailed report that showed our thinking throughout the research process, from exploratory data analysis to justifications for model choice, is accessible via this link. The code to reproduce our visualizations and findings is also publicly available as a GitHub repository here.\nIf you want to see awesome research projects in statistics and data science that our cohort made during CMSACamp 2026 (including us!), they are also publicly available here."
   }
 ]

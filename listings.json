@@ -1,7 +1,12 @@
 [
   {
+    "listing": "/blogs.html",
+    "items": []
+  },
+  {
     "listing": "/projects.html",
     "items": [
+      "/research/2026.12.10_Econ_of_Education_Proposal.html",
       "/research/2026.07.27_NCAA_Transfers.html",
       "/research/2026.04.23_Exp_Econ_Pre_Analysis.html",
       "/research/2025.12.05_Econometrics_Final_Project.html",
