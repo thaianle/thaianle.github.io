@@ -1,0 +1,19 @@
+---
+title: "Blogs"
+listing:
+  - id: research
+    contents: "blogs/*.qmd"
+    type: grid
+    sort: "date desc"
+    categories: true
+    sort-ui: [title, date]
+    filter-ui: [title, date]
+format:
+  html:
+    toc: true
+---
+
+**Page under construction. Check back later for more updates!**
+
+:::{#blogs}
+:::

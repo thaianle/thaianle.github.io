@@ -4,8 +4,47 @@ author: An Le, Lucas Budiansky
 date: "2026-05-17"
 image: ../images/2026.05.17_Bates_Hackathon.png
 format: html
-description: "<br><strong>Page under construction. Check back later for more updates!</strong>"
+description: "A 24-hour AI-assisted projects that compares volunteer-based flooding reports with official government storm reports."
 categories: [Python, Hackathon]
+
+# Embed a PDF file using the embedpdf extension (compatible even for mobile devices)
+embedpdf:
+  renderer: pdfjs
+  height: 1000
+  width: 800
+  toolbar: true
 ---
 
-**Page under construction. Check back later for more updates!**
+***Notes on Generative AI usage:*** **We used Generative AI, specifically Claude Code Pro, to perform the initial brainstorming, data wrangling and visualization code associated with our analysis findings. We did not use AI to generate the exact ideas expressed in our presentation nor the presentation itself.**
+
+This project was our prize-winning submission for the Bates College's first ever intramural hackathon, the Bobcat Hackathon [(see the hackathon's Instagram page here)](https://www.instagram.com/bobcat_hackathon/). I collaborated with a fellow first-year student to develop a systematic way of mapping volunteer-based flooding event reports to official storm report data from government agencies.
+
+Our motivation is rooted in the following goal: A climate-related incident that only appeared in volunteer-based but not in official data might indicate the area was desperately needing government involvement. In contrast, an incident that appeared in official but not in volunteer-based reports would prompt policy-makers to attentively consider the resident demographic and climate severity factors that could explain the lack of community alarms.
+
+Our presentation slides for this project are attached below:
+
+{{< pdf pdf_docs/2026.05.17_slides_Bates_Hackathon.pdf height=800 button="Download Slides" >}}
+
+A Jupyter Notebook file, which contains the detailed code to generate many visualizations used in the slides along with explanations, **will be available soon on a publicly available GitHub repository.** I developed this notebook file and the corresponding visualizations by prompting Claude Code Pro to perform certain parts of the data science workflow, which include data wrangling and visualization.
+
+Although the hackathon lasted for a very short time (literally just for 24 hours), I still felt that I learned a great deal from this friendly competition. I had the experience of performing an AI-assisted data analysis project under time pressure and with limited domain knowledge, which is a useful preparation for my upcoming internships and future programming projects.
+
+We would like to give special thanks to the Department of Digital and Computational Studies and the Center for Purposeful Work at Bates College, along with the main organizers, [Alina Kunakbayeva](https://www.linkedin.com/in/alina-kunakbayeva-212338357/), [Razvan Negru](https://www.linkedin.com/in/razvannegru/), and [Sakina Saidi](https://www.linkedin.com/in/sakina-saidi-b47474106/) for organizing such a meaningful learning opportunity right on our campus. In addition, we also want to express our gratitude to our mentor, Professor [Carrie Diaz Eaton](https://inquire.catapult.bates.edu/), for providing us with the case study and background information on the topic that helps make this project possible.
+
+To learn more about the hackathon and our case study, continue reading the additional information below.
+
+### About the Hackathon
+
+The [Bobcat Hackathon](https://www.instagram.com/bobcat_hackathon/) is considered Bates' first intramural hackathon, sponsored by the Department of Digital and Computational Studies and the Center for Purposeful Work at Bates College. On May 16-17, 2026, teams of 1-3 students built solutions to address certain issues as case studies from campus and community partners, which culminated in a final presentation. These partners would also serve as mentors where teams can ask questions and clarify expectations on the project's deliverables. Judges from industry, alumni, and faculty would pick the winners.
+
+Instead of showcasing pure technical skills, this hackathon was oriented towards business and community services. Each individual participant was allowed to use a temporary Claude AI Pro account for programming assistance, and as a result, no programming experience was required. However, from my personal experience at the hackathon, prior knowledge is still very useful to generate instructive and meaningful prompts that achieve the project's purpose much more efficiently under the time constraints.
+
+### About the Case Study
+
+The case study was proposed by Professor [Carrie Diaz Eaton](https://inquire.catapult.bates.edu/) as an expansion to their project-based and community-engaged course, DCS 236: "VECINA: Civic Data Design With and For Communities".
+
+**VECINA (Visualizing Environmental and Community Information for Neighborhood Advocacy)** is a research collaboration between data science researchers, the non-profit organization Woonasquatucket River Watershed Council (WRWC), and Latinx residents in Providence, Rhode Island. VECINA is aimed at documenting the community impacts of flooding in the area beyond the damage and fatalities, such as residents' lack of access to insurance, reporting channels, and support resources. Some projects from VECINA include conducting focus group interviews, constructing databases and maps of flood reports, and writing communications papers for scientists and city officials.
+
+Building on the data-related projects of VECINA, the case study suggested observing mismatches between data-driven flooding models and community report databases, or constructing maps that correlate flooding reports with existing infrastructure. We factored these suggestions in our actual hackathon submission.
+
+For additional information, see the full presentation of the case study in [this link](https://docs.google.com/presentation/d/1cRWgKsH89VfuwSmA_DyRBkyEFAZ1PiTlL1dZwG4ElAk/edit?usp=sharing) *(note that many slides contain Spanish texts with English equivalents.)*

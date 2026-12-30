@@ -11,7 +11,10 @@ website:
         text: Home
       - href: about.qmd
         text: Profile
-      - projects.qmd
+      - href: projects.qmd
+        text: Projects
+      - href: blogs.qmd
+        text: Blogs
 
 format:
   html:

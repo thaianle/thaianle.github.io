@@ -1,0 +1,13 @@
+---
+title: "Research Design Proposal: The Effects of Middle School Economic Need on New York City Specialized High School Application Rate"
+author: An Le
+date: "2026-12-10"
+image: ../images/my_logo.png
+format: html
+description: "<br><strong>Page under construction. Check back later for more updates!</strong>"
+categories: [Class Projects]
+---
+
+**Page under construction. Check back later for more updates!**
+
+Full project and code is available upon request.
